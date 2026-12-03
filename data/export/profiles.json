@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:25:45.208Z",
+  "generatedAt": "2026-12-03T03:43:00.091Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
@@ -69,14 +69,14 @@
         },
         {
           "name": "Marketing",
-          "count": 9
+          "count": 8
         },
         {
           "name": "Product",
           "count": 7
         },
         {
-          "name": "Success",
+          "name": "Operations",
           "count": 5
         }
       ],
@@ -95,10 +95,10 @@
         "Stripe",
         "Kubernetes",
         "Terraform",
-        "Snowflake",
-        "ClickHouse",
         "Redis",
-        "Segment"
+        "Segment",
+        "dbt",
+        "ClickHouse"
       ],
       "buyingRoles": [
         "Partnerships",
@@ -111,11 +111,11 @@
     "resend": {
       "positioning": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
       "category": null,
-      "openRoles": 11,
+      "openRoles": 9,
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 10
+          "count": 8
         },
         {
           "name": "Sales",
@@ -180,7 +180,7 @@
     "airbyte": {
       "positioning": "Airbyte is the open-source data integration platform: ELT pipelines into any warehouse, a context layer for AI agents, and 600+ connectors behind both.",
       "category": "open-source data integration platform",
-      "openRoles": 14,
+      "openRoles": 12,
       "hiringFocus": [
         {
           "name": "Engineering",
@@ -195,18 +195,14 @@
           "count": 2
         },
         {
-          "name": "Finance ",
-          "count": 1
-        },
-        {
-          "name": "Technical Support ",
+          "name": "IT & Security",
           "count": 1
         }
       ],
       "footprint": [
         "San Francisco",
-        "Canada",
-        "Toronto"
+        "Toronto",
+        "Canada"
       ],
       "techStack": [
         "Kubernetes",
@@ -272,15 +268,15 @@
     "vanta": {
       "positioning": "Vanta automates the complex and time-consuming process of SOC 2, HIPAA, ISO 27001, PCI, and GDPR compliance certification. Automate your security monitoring in weeks instead of mon",
       "category": null,
-      "openRoles": 60,
+      "openRoles": 58,
       "hiringFocus": [
         {
           "name": "Revenue",
-          "count": 35
+          "count": 34
         },
         {
           "name": "Software Engineering",
-          "count": 16
+          "count": 15
         },
         {
           "name": "Product Management",
@@ -304,17 +300,17 @@
         "Remote - Canada"
       ],
       "techStack": [
+        "Segment",
         "Salesforce",
         "Outreach",
         "Gong",
-        "Segment",
         "Snowflake"
       ],
       "buyingRoles": [
         "Security & Compliance"
       ],
       "compliance": [],
-      "stage": "Scaling hard — a large, broad open-role count",
+      "stage": "Scaling — hiring across several functions at once",
       "whyNow": []
     },
     "retool": {
@@ -332,11 +328,11 @@
     "linear": {
       "positioning": "Purpose-built for planning and building products with AI agents.",
       "category": null,
-      "openRoles": 30,
+      "openRoles": 31,
       "hiringFocus": [
         {
           "name": "GTM",
-          "count": 17
+          "count": 18
         },
         {
           "name": "Product",
