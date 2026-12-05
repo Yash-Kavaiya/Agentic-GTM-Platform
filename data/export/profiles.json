@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T05:08:13.385Z",
+  "generatedAt": "2026-12-05T13:14:27.700Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
       "category": null,
-      "openRoles": 9,
+      "openRoles": 10,
       "hiringFocus": [
         {
           "name": "Sales & Customer Success",
@@ -23,7 +23,7 @@
           "count": 1
         },
         {
-          "name": "Product Management",
+          "name": "People & Ops",
           "count": 1
         }
       ],
@@ -61,7 +61,7 @@
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 38
+          "count": 39
         },
         {
           "name": "Support",
@@ -72,11 +72,11 @@
           "count": 8
         },
         {
-          "name": "Product",
-          "count": 7
+          "name": "Operations",
+          "count": 6
         },
         {
-          "name": "Operations",
+          "name": "Product",
           "count": 6
         }
       ],
@@ -276,14 +276,14 @@
         },
         {
           "name": "Product Management",
-          "count": 4
+          "count": 3
         },
         {
-          "name": "Product Design",
+          "name": "Marketing",
           "count": 2
         },
         {
-          "name": "People",
+          "name": "Product Design",
           "count": 2
         }
       ],
@@ -324,11 +324,11 @@
     "linear": {
       "positioning": "Purpose-built for planning and building products with AI agents.",
       "category": null,
-      "openRoles": 31,
+      "openRoles": 30,
       "hiringFocus": [
         {
           "name": "GTM",
-          "count": 18
+          "count": 17
         },
         {
           "name": "Product",
@@ -445,14 +445,14 @@
     "inngest": {
       "positioning": "Build reliable background jobs, workflows, and AI agents without extra infrastructure. Automatic retries, flow control, and step-level observability.",
       "category": null,
-      "openRoles": 2,
+      "openRoles": 3,
       "hiringFocus": [
         {
-          "name": "Developer Success",
-          "count": 1
+          "name": "Engineering",
+          "count": 2
         },
         {
-          "name": "Engineering",
+          "name": "Developer Success",
           "count": 1
         }
       ],
