@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:26:05.365Z",
+  "generatedAt": "2026-12-09T17:51:34.566Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
@@ -57,11 +57,11 @@
     "supabase": {
       "positioning": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "category": null,
-      "openRoles": 81,
+      "openRoles": 79,
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 37
+          "count": 35
         },
         {
           "name": "Support",
@@ -264,19 +264,15 @@
     "vanta": {
       "positioning": "Vanta automates the complex and time-consuming process of SOC 2, HIPAA, ISO 27001, PCI, and GDPR compliance certification. Automate your security monitoring in weeks instead of mon",
       "category": null,
-      "openRoles": 50,
+      "openRoles": 49,
       "hiringFocus": [
         {
           "name": "Revenue",
-          "count": 34
+          "count": 35
         },
         {
           "name": "Software Engineering",
-          "count": 11
-        },
-        {
-          "name": "Marketing",
-          "count": 2
+          "count": 9
         },
         {
           "name": "People",
@@ -284,6 +280,10 @@
         },
         {
           "name": "Product Design",
+          "count": 1
+        },
+        {
+          "name": "Product Management",
           "count": 1
         }
       ],
@@ -293,13 +293,13 @@
         "London, UK",
         "San Francisco, CA",
         "Washington, D.C.",
-        "Remote - Canada"
+        "Tokyo, Japan"
       ],
       "techStack": [
-        "Segment",
         "Salesforce",
         "Outreach",
-        "Gong"
+        "Gong",
+        "Segment"
       ],
       "buyingRoles": [
         "Security & Compliance"
