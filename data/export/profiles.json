@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:51:34.566Z",
+  "generatedAt": "2026-12-10T19:32:03.152Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
@@ -57,7 +57,7 @@
     "supabase": {
       "positioning": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "category": null,
-      "openRoles": 79,
+      "openRoles": 80,
       "hiringFocus": [
         {
           "name": "Engineering",
@@ -73,7 +73,7 @@
         },
         {
           "name": "Operations",
-          "count": 6
+          "count": 7
         },
         {
           "name": "Product",
@@ -176,7 +176,7 @@
     "airbyte": {
       "positioning": "Airbyte is the open-source data integration platform: ELT pipelines into any warehouse, a context layer for AI agents, and 600+ connectors behind both.",
       "category": "open-source data integration platform",
-      "openRoles": 11,
+      "openRoles": 12,
       "hiringFocus": [
         {
           "name": "Engineering",
@@ -188,7 +188,7 @@
         },
         {
           "name": "Marketing",
-          "count": 2
+          "count": 3
         },
         {
           "name": "IT & Security",
@@ -264,7 +264,7 @@
     "vanta": {
       "positioning": "Vanta automates the complex and time-consuming process of SOC 2, HIPAA, ISO 27001, PCI, and GDPR compliance certification. Automate your security monitoring in weeks instead of mon",
       "category": null,
-      "openRoles": 49,
+      "openRoles": 50,
       "hiringFocus": [
         {
           "name": "Revenue",
@@ -279,11 +279,11 @@
           "count": 2
         },
         {
-          "name": "Product Design",
-          "count": 1
+          "name": "Marketing",
+          "count": 2
         },
         {
-          "name": "Product Management",
+          "name": "Product Design",
           "count": 1
         }
       ],
