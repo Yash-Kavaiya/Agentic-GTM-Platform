@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:32:03.152Z",
+  "generatedAt": "2026-12-11T20:45:47.732Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
@@ -111,11 +111,15 @@
     "resend": {
       "positioning": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
       "category": null,
-      "openRoles": 8,
+      "openRoles": 9,
       "hiringFocus": [
         {
           "name": "Engineering",
           "count": 8
+        },
+        {
+          "name": "Sales",
+          "count": 1
         }
       ],
       "footprint": [
@@ -241,7 +245,6 @@
       ],
       "footprint": [
         "Remote-North & South America",
-        "Remote (US, Canada & UK)",
         "Global Remote",
         "Remote-US",
         "Remote-EU"
@@ -264,11 +267,11 @@
     "vanta": {
       "positioning": "Vanta automates the complex and time-consuming process of SOC 2, HIPAA, ISO 27001, PCI, and GDPR compliance certification. Automate your security monitoring in weeks instead of mon",
       "category": null,
-      "openRoles": 50,
+      "openRoles": 49,
       "hiringFocus": [
         {
           "name": "Revenue",
-          "count": 35
+          "count": 34
         },
         {
           "name": "Software Engineering",
@@ -404,12 +407,16 @@
       "hiringFocus": [
         {
           "name": "Design",
-          "count": 2
+          "count": 1
+        },
+        {
+          "name": "Developer success",
+          "count": 1
         }
       ],
       "footprint": [
-        "Remote or In-Office in San Francisco",
-        "Remote"
+        "Remote",
+        "Remote or In-Office in San Francisco"
       ],
       "techStack": [],
       "buyingRoles": [],
