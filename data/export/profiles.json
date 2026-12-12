@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:45:47.732Z",
+  "generatedAt": "2026-12-12T19:31:14.586Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
@@ -326,11 +326,11 @@
     "linear": {
       "positioning": "Purpose-built for planning and building products with AI agents.",
       "category": null,
-      "openRoles": 31,
+      "openRoles": 30,
       "hiringFocus": [
         {
           "name": "GTM",
-          "count": 17
+          "count": 16
         },
         {
           "name": "Product",
@@ -451,28 +451,23 @@
     "inngest": {
       "positioning": "Build reliable background jobs, workflows, and AI agents without extra infrastructure. Automatic retries, flow control, and step-level observability.",
       "category": null,
-      "openRoles": 3,
+      "openRoles": 2,
       "hiringFocus": [
         {
           "name": "Engineering",
           "count": 2
-        },
-        {
-          "name": "Developer Success",
-          "count": 1
         }
       ],
       "footprint": [
-        "San Francisco",
         "US/San Francisco"
       ],
       "techStack": [
-        "Postgres",
-        "Redis",
         "ClickHouse",
         "Kafka",
         "Kubernetes",
-        "Terraform"
+        "Terraform",
+        "Postgres",
+        "Redis"
       ],
       "buyingRoles": [],
       "compliance": [],
