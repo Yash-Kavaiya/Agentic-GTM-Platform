@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:59:21.129Z",
+  "generatedAt": "2026-12-14T20:43:37.890Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
@@ -57,11 +57,11 @@
     "supabase": {
       "positioning": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "category": null,
-      "openRoles": 80,
+      "openRoles": 81,
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 35
+          "count": 36
         },
         {
           "name": "Support",
@@ -111,11 +111,11 @@
     "resend": {
       "positioning": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
       "category": null,
-      "openRoles": 9,
+      "openRoles": 7,
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 8
+          "count": 6
         },
         {
           "name": "Sales",
@@ -127,7 +127,6 @@
         "Europe"
       ],
       "techStack": [
-        "Kubernetes",
         "Terraform",
         "Postgres",
         "Redis"
@@ -326,11 +325,11 @@
     "linear": {
       "positioning": "Purpose-built for planning and building products with AI agents.",
       "category": null,
-      "openRoles": 30,
+      "openRoles": 31,
       "hiringFocus": [
         {
           "name": "GTM",
-          "count": 16
+          "count": 17
         },
         {
           "name": "Product",
