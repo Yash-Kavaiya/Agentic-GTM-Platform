@@ -1,21 +1,13 @@
 {
-  "generatedAt": "2026-12-17T10:54:45.052Z",
+  "generatedAt": "2026-12-18T10:29:00.422Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
       "category": null,
-      "openRoles": 10,
+      "openRoles": 7,
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 2
-        },
-        {
-          "name": "Finance",
-          "count": 2
-        },
-        {
-          "name": "Marketing",
           "count": 2
         },
         {
@@ -23,13 +15,20 @@
           "count": 1
         },
         {
-          "name": "Sales & Customer Success",
+          "name": "People & Ops",
+          "count": 1
+        },
+        {
+          "name": "Product Management",
+          "count": 1
+        },
+        {
+          "name": "Finance",
           "count": 1
         }
       ],
       "footprint": [
         "Remote",
-        "Remote (EMEA)",
         "Hybrid (UK)",
         "Remote (US)"
       ],
@@ -399,19 +398,14 @@
     "clerk": {
       "positioning": "The easiest way to add authentication and user management to your application. Purpose-built for React, Next.js, Remix, and “The Modern Web”.",
       "category": null,
-      "openRoles": 2,
+      "openRoles": 1,
       "hiringFocus": [
-        {
-          "name": "Design",
-          "count": 1
-        },
         {
           "name": "Developer success",
           "count": 1
         }
       ],
       "footprint": [
-        "Remote",
         "Remote or In-Office in San Francisco"
       ],
       "techStack": [],
