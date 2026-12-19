@@ -1,18 +1,14 @@
 {
-  "generatedAt": "2026-12-18T10:29:00.422Z",
+  "generatedAt": "2026-12-19T09:58:48.613Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
       "category": null,
-      "openRoles": 7,
+      "openRoles": 6,
       "hiringFocus": [
         {
           "name": "Engineering",
           "count": 2
-        },
-        {
-          "name": "Support Engineering",
-          "count": 1
         },
         {
           "name": "People & Ops",
@@ -24,6 +20,10 @@
         },
         {
           "name": "Finance",
+          "count": 1
+        },
+        {
+          "name": "Marketing",
           "count": 1
         }
       ],
@@ -56,7 +56,7 @@
     "supabase": {
       "positioning": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "category": null,
-      "openRoles": 81,
+      "openRoles": 83,
       "hiringFocus": [
         {
           "name": "Engineering",
@@ -64,7 +64,7 @@
         },
         {
           "name": "Support",
-          "count": 10
+          "count": 12
         },
         {
           "name": "Marketing",
@@ -110,11 +110,11 @@
     "resend": {
       "positioning": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
       "category": null,
-      "openRoles": 7,
+      "openRoles": 11,
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 6
+          "count": 10
         },
         {
           "name": "Sales",
@@ -126,6 +126,7 @@
         "Europe"
       ],
       "techStack": [
+        "Kubernetes",
         "Terraform",
         "Postgres",
         "Redis"
@@ -264,15 +265,15 @@
     "vanta": {
       "positioning": "Vanta automates the complex and time-consuming process of SOC 2, HIPAA, ISO 27001, PCI, and GDPR compliance certification. Automate your security monitoring in weeks instead of mon",
       "category": null,
-      "openRoles": 40,
+      "openRoles": 37,
       "hiringFocus": [
         {
           "name": "Revenue",
-          "count": 32
+          "count": 31
         },
         {
           "name": "Software Engineering",
-          "count": 4
+          "count": 2
         },
         {
           "name": "Marketing",
@@ -291,14 +292,12 @@
         "Dublin, Ireland",
         "Remote U.S.",
         "London, UK",
-        "San Francisco, CA",
         "Tokyo, Japan",
         "Remote - Canada"
       ],
       "techStack": [
         "Salesforce",
         "Outreach",
-        "Gong",
         "Segment"
       ],
       "buyingRoles": [],
@@ -441,11 +440,15 @@
     "inngest": {
       "positioning": "Build reliable background jobs, workflows, and AI agents without extra infrastructure. Automatic retries, flow control, and step-level observability.",
       "category": null,
-      "openRoles": 2,
+      "openRoles": 3,
       "hiringFocus": [
         {
           "name": "Engineering",
           "count": 2
+        },
+        {
+          "name": "Solutions Engineering",
+          "count": 1
         }
       ],
       "footprint": [
@@ -455,9 +458,9 @@
         "ClickHouse",
         "Kafka",
         "Kubernetes",
-        "Terraform",
         "Postgres",
-        "Redis"
+        "Redis",
+        "Terraform"
       ],
       "buyingRoles": [],
       "compliance": [],
