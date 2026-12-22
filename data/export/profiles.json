@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T11:43:01.684Z",
+  "generatedAt": "2026-12-22T11:26:57.059Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
       "category": null,
-      "openRoles": 5,
+      "openRoles": 6,
       "hiringFocus": [
         {
           "name": "Engineering",
@@ -21,6 +21,10 @@
         {
           "name": "Finance",
           "count": 1
+        },
+        {
+          "name": "Sales & Customer Success",
+          "count": 1
         }
       ],
       "footprint": [
@@ -30,7 +34,9 @@
       ],
       "techStack": [
         "Kubernetes",
-        "Terraform"
+        "Terraform",
+        "Segment",
+        "Salesforce"
       ],
       "buyingRoles": [],
       "compliance": [],
@@ -63,11 +69,11 @@
           "count": 12
         },
         {
-          "name": "Marketing",
-          "count": 8
+          "name": "Operations",
+          "count": 7
         },
         {
-          "name": "Operations",
+          "name": "Marketing",
           "count": 7
         },
         {
@@ -106,11 +112,15 @@
     "resend": {
       "positioning": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
       "category": null,
-      "openRoles": 11,
+      "openRoles": 15,
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 10
+          "count": 12
+        },
+        {
+          "name": "Operations",
+          "count": 2
         },
         {
           "name": "Sales",
@@ -118,14 +128,20 @@
         }
       ],
       "footprint": [
-        "Americas",
-        "Europe"
+        "Europe",
+        "Americas"
       ],
       "techStack": [
         "Kubernetes",
         "Terraform",
-        "Postgres",
-        "Redis"
+        "Snowflake",
+        "Databricks",
+        "BigQuery",
+        "Redshift",
+        "dbt",
+        "Airflow",
+        "Fivetran",
+        "ClickHouse"
       ],
       "buyingRoles": [
         "Security & Compliance"
@@ -265,14 +281,14 @@
       "hiringFocus": [
         {
           "name": "Revenue",
-          "count": 33
-        },
-        {
-          "name": "Software Engineering",
-          "count": 2
+          "count": 32
         },
         {
           "name": "Marketing",
+          "count": 3
+        },
+        {
+          "name": "Software Engineering",
           "count": 2
         },
         {
@@ -289,6 +305,7 @@
         "Dublin, Ireland",
         "Remote U.S.",
         "Tokyo, Japan",
+        "Sydney, Australia",
         "Remote - Canada"
       ],
       "techStack": [
@@ -319,11 +336,11 @@
     "linear": {
       "positioning": "Purpose-built for planning and building products with AI agents.",
       "category": null,
-      "openRoles": 32,
+      "openRoles": 33,
       "hiringFocus": [
         {
           "name": "GTM",
-          "count": 18
+          "count": 19
         },
         {
           "name": "Product",
