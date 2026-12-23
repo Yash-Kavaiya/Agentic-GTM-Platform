@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:26:57.059Z",
+  "generatedAt": "2026-12-23T11:24:15.201Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
@@ -58,19 +58,15 @@
     "supabase": {
       "positioning": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "category": null,
-      "openRoles": 83,
+      "openRoles": 80,
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 36
+          "count": 35
         },
         {
           "name": "Support",
           "count": 12
-        },
-        {
-          "name": "Operations",
-          "count": 7
         },
         {
           "name": "Marketing",
@@ -79,6 +75,10 @@
         {
           "name": "Product",
           "count": 6
+        },
+        {
+          "name": "Operations",
+          "count": 5
         }
       ],
       "footprint": [
@@ -277,11 +277,11 @@
     "vanta": {
       "positioning": "Vanta automates the complex and time-consuming process of SOC 2, HIPAA, ISO 27001, PCI, and GDPR compliance certification. Automate your security monitoring in weeks instead of mon",
       "category": null,
-      "openRoles": 39,
+      "openRoles": 38,
       "hiringFocus": [
         {
           "name": "Revenue",
-          "count": 32
+          "count": 31
         },
         {
           "name": "Marketing",
