@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:24:15.201Z",
+  "generatedAt": "2026-12-24T11:24:14.413Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
@@ -58,11 +58,11 @@
     "supabase": {
       "positioning": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "category": null,
-      "openRoles": 80,
+      "openRoles": 78,
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 35
+          "count": 34
         },
         {
           "name": "Support",
@@ -73,11 +73,11 @@
           "count": 7
         },
         {
-          "name": "Product",
-          "count": 6
+          "name": "Operations",
+          "count": 5
         },
         {
-          "name": "Operations",
+          "name": "Success",
           "count": 5
         }
       ],
@@ -191,7 +191,7 @@
     "airbyte": {
       "positioning": "Airbyte is the open-source data integration platform: ELT pipelines into any warehouse, a context layer for AI agents, and 600+ connectors behind both.",
       "category": "open-source data integration platform",
-      "openRoles": 10,
+      "openRoles": 8,
       "hiringFocus": [
         {
           "name": "Engineering",
@@ -199,7 +199,7 @@
         },
         {
           "name": "Sales",
-          "count": 4
+          "count": 2
         },
         {
           "name": "IT & Security",
@@ -219,7 +219,6 @@
         "Postgres",
         "Kubernetes",
         "Terraform",
-        "Salesforce",
         "Outreach"
       ],
       "buyingRoles": [],
@@ -277,11 +276,11 @@
     "vanta": {
       "positioning": "Vanta automates the complex and time-consuming process of SOC 2, HIPAA, ISO 27001, PCI, and GDPR compliance certification. Automate your security monitoring in weeks instead of mon",
       "category": null,
-      "openRoles": 38,
+      "openRoles": 39,
       "hiringFocus": [
         {
           "name": "Revenue",
-          "count": 31
+          "count": 32
         },
         {
           "name": "Marketing",
@@ -336,11 +335,11 @@
     "linear": {
       "positioning": "Purpose-built for planning and building products with AI agents.",
       "category": null,
-      "openRoles": 33,
+      "openRoles": 30,
       "hiringFocus": [
         {
           "name": "GTM",
-          "count": 19
+          "count": 16
         },
         {
           "name": "Product",
@@ -355,7 +354,6 @@
         "Europe",
         "North America",
         "London",
-        "Australia",
         "Singapore"
       ],
       "techStack": [
