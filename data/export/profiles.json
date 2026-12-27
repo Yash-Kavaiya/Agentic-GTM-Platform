@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:55:18.833Z",
+  "generatedAt": "2026-12-27T11:05:38.547Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
@@ -58,7 +58,7 @@
     "supabase": {
       "positioning": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "category": null,
-      "openRoles": 78,
+      "openRoles": 77,
       "hiringFocus": [
         {
           "name": "Engineering",
@@ -70,7 +70,7 @@
         },
         {
           "name": "Marketing",
-          "count": 7
+          "count": 6
         },
         {
           "name": "Operations",
