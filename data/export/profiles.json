@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T11:47:23.559Z",
+  "generatedAt": "2026-12-31T12:12:10.741Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
       "category": null,
-      "openRoles": 6,
+      "openRoles": 7,
       "hiringFocus": [
         {
           "name": "Engineering",
@@ -112,11 +112,11 @@
     "resend": {
       "positioning": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
       "category": null,
-      "openRoles": 15,
+      "openRoles": 17,
       "hiringFocus": [
         {
           "name": "Engineering",
-          "count": 12
+          "count": 14
         },
         {
           "name": "Operations",
