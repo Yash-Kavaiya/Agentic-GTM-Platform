@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:12:10.741Z",
+  "generatedAt": "2027-01-01T12:41:03.998Z",
   "profiles": {
     "posthog": {
       "positioning": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
@@ -411,17 +411,23 @@
     "clerk": {
       "positioning": "The easiest way to add authentication and user management to your application. Purpose-built for React, Next.js, Remix, and “The Modern Web”.",
       "category": null,
-      "openRoles": 1,
+      "openRoles": 2,
       "hiringFocus": [
         {
           "name": "Developer success",
+          "count": 1
+        },
+        {
+          "name": "Sales",
           "count": 1
         }
       ],
       "footprint": [
         "Remote or In-Office in San Francisco"
       ],
-      "techStack": [],
+      "techStack": [
+        "Outreach"
+      ],
       "buyingRoles": [],
       "compliance": [],
       "stage": "Hiring selectively — a handful of open roles",

@@ -1,0 +1,12 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T12:41:04.033Z",
+  "headline": "Friday 1 January — nothing moved overnight",
+  "entries": [],
+  "belowThreshold": 0,
+  "totals": {
+    "accountsMoved": 0,
+    "signalsFired": 0,
+    "evidenceItems": 0
+  }
+}
